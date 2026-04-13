@@ -1,0 +1,38 @@
+/* 전역 기본 스타일 — Vite 기본값을 덮어씁니다 */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: #F8FAFC;
+  color: #1E293B;
+  line-height: 1.6;
+}
+
+/* h1~h3, p 기본 여백 초기화 */
+h1, h2, h3 {
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+/* 버튼이 폰트를 상속받도록 */
+button {
+  font-family: inherit;
+}
+
+/* Vite 기본값으로 #root에 width/border 등이 설정되어 있어서 초기화 */
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  text-align: left;
+  border: none;
+  min-height: 100vh;
+  display: block;
+}

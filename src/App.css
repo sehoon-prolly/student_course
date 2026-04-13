@@ -1,0 +1,922 @@
+/* ===========================
+   공통 레이아웃
+   =========================== */
+
+.app {
+  min-height: 100vh;
+  background: #F8FAFC;
+}
+
+/* ===========================
+   네비게이션 바
+   =========================== */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  background: white;
+  border-bottom: 1px solid #E2E8F0;
+  z-index: 100;
+}
+
+.navbar-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-logo {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1E293B;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 8px;
+}
+
+.nav-link {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  background: none;
+  color: #64748B;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.nav-link:hover {
+  background: #F1F5F9;
+  color: #1E293B;
+}
+
+.nav-link.active {
+  background: #EFF6FF;
+  color: #3B82F6;
+  font-weight: 600;
+}
+
+/* ===========================
+   공통 버튼 스타일
+   =========================== */
+
+.btn-primary {
+  background: #3B82F6;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-primary:hover {
+  background: #2563EB;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+}
+
+.btn-secondary {
+  background: white;
+  color: #3B82F6;
+  border: 2px solid #3B82F6;
+  padding: 12px 28px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-secondary:hover {
+  background: #EFF6FF;
+}
+
+.btn-danger {
+  background: #EF4444;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.btn-danger:hover {
+  background: #DC2626;
+}
+
+.btn-cancel {
+  background: #F1F5F9;
+  color: #64748B;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-cancel:hover {
+  background: #E2E8F0;
+}
+
+/* ===========================
+   랜딩 페이지 — 히어로 섹션
+   =========================== */
+
+.hero {
+  background: linear-gradient(135deg, #EFF6FF 0%, #F0FDF4 100%);
+  padding: 100px 24px;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: #DBEAFE;
+  color: #2563EB;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 6px 16px;
+  border-radius: 999px;
+  margin-bottom: 24px;
+}
+
+.hero-title {
+  font-size: 52px;
+  font-weight: 800;
+  color: #1E293B;
+  line-height: 1.2;
+  margin: 0 0 20px;
+  letter-spacing: -1px;
+}
+
+.highlight {
+  color: #3B82F6;
+}
+
+.hero-subtitle {
+  font-size: 18px;
+  color: #64748B;
+  line-height: 1.7;
+  margin: 0 0 40px;
+}
+
+/* CTA 버튼 영역: primary(파란색 배경) + secondary(테두리) 2개 */
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ===========================
+   랜딩 페이지 — 기능 카드 섹션
+   =========================== */
+
+.features {
+  padding: 80px 24px;
+  background: white;
+}
+
+/* 콘텐츠 최대 너비 제한, 양쪽 여백 자동 */
+.section-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1E293B;
+  text-align: center;
+  margin: 0 0 12px;
+}
+
+.section-subtitle {
+  font-size: 18px;
+  color: #64748B;
+  text-align: center;
+  margin: 0 0 56px;
+}
+
+/* 3열 그리드로 카드 배치 */
+.feature-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.feature-card {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  padding: 32px;
+  transition: all 0.2s;
+}
+
+.feature-card:hover {
+  border-color: #3B82F6;
+  box-shadow: 0 8px 24px rgba(59, 130, 246, 0.1);
+  transform: translateY(-4px);
+}
+
+.card-icon {
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+
+.feature-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1E293B;
+  margin: 0 0 12px;
+}
+
+.feature-card p {
+  font-size: 15px;
+  color: #64748B;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* ===========================
+   랜딩 페이지 — 후기 섹션
+   =========================== */
+
+.testimonials {
+  padding: 80px 24px;
+  background: #F8FAFC;
+}
+
+.testimonial-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.testimonial-card {
+  background: white;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  padding: 28px;
+}
+
+.testimonial-text {
+  font-size: 15px;
+  color: #475569;
+  line-height: 1.7;
+  margin: 0 0 20px;
+  font-style: italic;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* 이름 첫 글자를 동그란 아바타로 표시 */
+.author-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #3B82F6;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.author-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1E293B;
+  margin: 0 0 2px;
+}
+
+.author-school {
+  font-size: 13px;
+  color: #94A3B8;
+  margin: 0;
+}
+
+/* ===========================
+   랜딩 페이지 — 푸터
+   =========================== */
+
+.footer {
+  background: #1E293B;
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.footer-logo {
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+  margin: 0 0 8px;
+}
+
+.footer-text {
+  font-size: 14px;
+  color: #94A3B8;
+  margin: 0 0 24px;
+}
+
+.footer-copy {
+  font-size: 13px;
+  color: #64748B;
+  margin: 0;
+}
+
+/* ===========================
+   설정 페이지
+   =========================== */
+
+.settings-page {
+  padding: 48px 24px;
+}
+
+.settings-inner {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.settings-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1E293B;
+  margin: 0 0 32px;
+}
+
+.settings-section {
+  background: white;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.settings-section-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1E293B;
+  margin: 0 0 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #F1F5F9;
+}
+
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+}
+
+/* 행이 여러 개면 가느다란 구분선 */
+.setting-row + .setting-row {
+  border-top: 1px solid #F8FAFC;
+}
+
+.setting-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.setting-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1E293B;
+}
+
+.setting-desc {
+  font-size: 13px;
+  color: #94A3B8;
+}
+
+/* 토글 스위치 */
+.toggle {
+  width: 48px;
+  height: 28px;
+  border-radius: 999px;
+  background: #CBD5E1;   /* 꺼진 상태: 회색 */
+  border: none;
+  cursor: pointer;
+  position: relative;
+  transition: background 0.2s;
+  flex-shrink: 0;
+  padding: 0;
+}
+
+.toggle.on {
+  background: #3B82F6;   /* 켜진 상태: 파란색 */
+}
+
+/* 토글 위의 흰 동그라미 */
+.toggle-thumb {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: white;
+  transition: transform 0.2s;
+  display: block;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+/* 켜진 상태: 동그라미를 오른쪽으로 이동 */
+.toggle.on .toggle-thumb {
+  transform: translateX(20px);
+}
+
+/* 언어 드롭다운 */
+.language-select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #E2E8F0;
+  font-size: 14px;
+  color: #1E293B;
+  background: white;
+  cursor: pointer;
+  min-width: 120px;
+}
+
+.language-select:focus {
+  outline: 2px solid #3B82F6;
+  outline-offset: 2px;
+}
+
+/* 계정 삭제 영역 — 테두리를 빨간색으로 강조 */
+.danger-zone {
+  border-color: #FEE2E2;
+}
+
+.danger-title {
+  color: #EF4444;
+}
+
+/* FAQ 아코디언 */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.faq-item {
+  border: 1px solid #F1F5F9;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.faq-question {
+  width: 100%;
+  text-align: left;
+  background: #F8FAFC;
+  border: none;
+  padding: 16px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1E293B;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  transition: background 0.2s;
+}
+
+.faq-question:hover {
+  background: #F1F5F9;
+}
+
+/* 화살표 아이콘 */
+.faq-arrow {
+  font-size: 12px;
+  color: #94A3B8;
+  transition: transform 0.2s;
+  flex-shrink: 0;
+}
+
+/* 열렸을 때 화살표 회전 */
+.faq-arrow.open {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  padding: 16px 20px;
+  background: white;
+  border-top: 1px solid #F1F5F9;
+}
+
+.faq-answer p {
+  font-size: 14px;
+  color: #64748B;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* 계정 삭제 확인 모달 */
+.modal-overlay {
+  position: fixed;
+  inset: 0;                        /* top/right/bottom/left 모두 0 */
+  background: rgba(0, 0, 0, 0.5);  /* 반투명 검은 배경 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 24px;
+}
+
+.modal {
+  background: white;
+  border-radius: 20px;
+  padding: 32px;
+  max-width: 440px;
+  width: 100%;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.modal-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1E293B;
+  margin: 0 0 16px;
+}
+
+.modal-text {
+  font-size: 15px;
+  color: #64748B;
+  line-height: 1.7;
+  margin: 0 0 28px;
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+/* ===========================
+   과목 목록 페이지
+   =========================== */
+
+.courses-page {
+  padding: 48px 24px;
+}
+
+.courses-inner {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.courses-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1E293B;
+  margin: 0 0 8px;
+}
+
+.courses-subtitle {
+  font-size: 16px;
+  color: #64748B;
+  margin: 0 0 32px;
+}
+
+/* 검색바 */
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: white;
+  border: 2px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 0 16px;
+  gap: 12px;
+  margin-bottom: 20px;
+  transition: border-color 0.2s;
+}
+
+/* 검색바 안에 포커스가 있으면 테두리 파란색 */
+.search-bar:focus-within {
+  border-color: #3B82F6;
+}
+
+.search-icon {
+  font-size: 18px;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  padding: 14px 0;
+  color: #1E293B;
+  background: transparent;
+}
+
+.search-input::placeholder {
+  color: #94A3B8;
+}
+
+/* 검색어 지우기 버튼 */
+.search-clear {
+  background: none;
+  border: none;
+  color: #94A3B8;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 4px;
+}
+
+/* 필터 chips + 정렬 드롭다운 한 줄 */
+.filter-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.filter-chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* 필터 chip (캡슐 모양 버튼) */
+.chip {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid #E2E8F0;
+  background: white;
+  font-size: 14px;
+  color: #64748B;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.chip:hover {
+  border-color: #3B82F6;
+  color: #3B82F6;
+}
+
+/* 선택된 chip */
+.chip.active {
+  background: #3B82F6;
+  border-color: #3B82F6;
+  color: white;
+  font-weight: 600;
+}
+
+/* 정렬 드롭다운 */
+.sort-select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #E2E8F0;
+  font-size: 14px;
+  color: #1E293B;
+  background: white;
+  cursor: pointer;
+}
+
+.sort-select:focus {
+  outline: 2px solid #3B82F6;
+  outline-offset: 2px;
+}
+
+/* 결과 수 텍스트 */
+.result-count {
+  font-size: 14px;
+  color: #94A3B8;
+  margin: 0 0 20px;
+}
+
+/* 로딩 상태 */
+.loading-state {
+  text-align: center;
+  padding: 80px 24px;
+  color: #64748B;
+}
+
+/* 빙글빙글 도는 스피너 */
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #E2E8F0;
+  border-top-color: #3B82F6;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin: 0 auto 16px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 빈 상태 (검색 결과 없음) */
+.empty-state {
+  text-align: center;
+  padding: 80px 24px;
+  color: #64748B;
+}
+
+.empty-icon {
+  font-size: 56px;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.empty-state h3 {
+  font-size: 20px;
+  color: #1E293B;
+  margin: 0 0 8px;
+}
+
+.empty-state p {
+  margin: 0 0 24px;
+}
+
+/* 과목 카드 — 2열 그리드 */
+.course-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.course-card {
+  background: white;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  padding: 24px;
+  transition: all 0.2s;
+}
+
+.course-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+.course-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+/* 과목 카테고리 배지 */
+.category-badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.badge-required { background: #DBEAFE; color: #2563EB; } /* 전공필수 — 파란색 */
+.badge-elective { background: #D1FAE5; color: #059669; } /* 전공선택 — 초록색 */
+.badge-general  { background: #FEF3C7; color: #D97706; } /* 교양     — 노란색 */
+
+.course-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1E293B;
+  margin: 0 0 4px;
+}
+
+.course-professor {
+  font-size: 14px;
+  color: #94A3B8;
+  margin: 0;
+}
+
+.course-rating {
+  font-size: 16px;
+  font-weight: 600;
+  color: #F59E0B;
+  white-space: nowrap;
+}
+
+.course-card-body {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+  align-items: center;
+}
+
+.course-info {
+  font-size: 13px;
+  color: #64748B;
+}
+
+.course-seats {
+  font-size: 13px;
+  font-weight: 600;
+  color: #10B981;   /* 기본: 초록 */
+  margin-left: auto;
+}
+
+.seats-low  { color: #F59E0B; } /* 잔여석 적으면 노란색 경고 */
+.seats-full { color: #EF4444; } /* 마감이면 빨간색 */
+
+/* 수강 추가 버튼 */
+.btn-add {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #3B82F6;
+  background: transparent;
+  color: #3B82F6;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-add:hover:not(.disabled) {
+  background: #3B82F6;
+  color: white;
+}
+
+.btn-add.disabled {
+  border-color: #E2E8F0;
+  color: #94A3B8;
+  cursor: not-allowed;
+}
+
+/* ===========================
+   반응형 — 모바일 (768px 이하)
+   =========================== */
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 64px 20px;
+  }
+
+  .hero-title {
+    font-size: 36px;
+  }
+
+  .hero-subtitle {
+    font-size: 16px;
+  }
+
+  /* 카드들을 1열로 변경 */
+  .feature-cards,
+  .testimonial-cards,
+  .course-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+
+  /* 필터 행을 세로 방향으로 */
+  .filter-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* 모달 버튼을 세로 방향으로 */
+  .modal-buttons {
+    flex-direction: column-reverse;
+  }
+
+  .modal-buttons button {
+    width: 100%;
+  }
+}
